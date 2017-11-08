@@ -4,10 +4,12 @@ Reading paper, searching explaninig links. Watched David Silver lectures on Rein
   * [AlgoGo Zero diagram](https://medium.com/applied-data-science/alphago-zero-explained-in-one-diagram-365f5abf67e0)
   * [Blog post about AG Zero](http://tim.hibal.org/blog/alpha-zero-how-and-why-it-works/)
   * [David Silver RL course](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html)
+
 10h
 
 ### 06.11. - 12.11.
 Implemented ugly version of 2048, using Numba. Naive MC search (just plays randomly from state, selects move with best avg score). Seems I cannot quite get the results that SO guy got, weird. It gets consistently to 2048 with 1000 plays per move though. Numba is very nice though, can do ca 20 000 game sims per second.
   * [StackOverflow post about naive MC search](https://stackoverflow.com/questions/22342854/what-is-the-optimal-algorithm-for-the-game-2048/23853848#23853848)
   * [Numba](http://numba.pydata.org/)
+
 5h
