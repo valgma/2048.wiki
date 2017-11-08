@@ -17,4 +17,6 @@ Ideas from Ardi/Tambet & discussion
   * Score should be a good indicator for value function.
   * Value function could be 1, if beat previous version, 0 if not.
 
+Simple MC search. **Move count** vs **score**
+
 6h
