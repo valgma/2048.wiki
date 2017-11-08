@@ -11,6 +11,8 @@ Reading paper, searching explaninig links. Watched David Silver lectures on Rein
 Implemented ugly version of 2048, using Numba. Naive MC search (just plays randomly from state, selects move with best avg score). Seems I cannot quite get the results that SO guy got, weird. It gets consistently to 2048 with 1000 plays per move though. Numba is very nice though, can do ca 20 000 game sims per second.
 
 Ok, had a small bug in MC score calc. Now works better, getting 2048 with 100 sims, sometimes 4096 with 1000. Quite close to SO guy. Also added support for parallel comp - needs newest Numba though. About doubled the speed.
+
+After fixing another bug, the results are same as SO guy. Somewhat slower though.
   * [StackOverflow post about naive MC search](https://stackoverflow.com/questions/22342854/what-is-the-optimal-algorithm-for-the-game-2048/23853848#23853848)
   * [Numba](http://numba.pydata.org/)
 
