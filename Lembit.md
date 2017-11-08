@@ -12,4 +12,9 @@ Implemented ugly version of 2048, using Numba. Naive MC search (just plays rando
   * [StackOverflow post about naive MC search](https://stackoverflow.com/questions/22342854/what-is-the-optimal-algorithm-for-the-game-2048/23853848#23853848)
   * [Numba](http://numba.pydata.org/)
 
-5h
+Ideas from Ardi/Tambet & discussion
+  * Use binary feature vector instead of powers of 2.
+  * Score should be a good indicator for value function.
+  * Value function could be 1, if beat previous version, 0 if not.
+
+6h
