@@ -23,4 +23,6 @@ Ideas from Ardi/Tambet & discussion
 
 Simple MC search. **Move count** vs **score**. Some small testing (20 samples) seemed to indicate that score does work a bit better than move_count, move_count didnt get over 2048 while score sometimes did.
 
-7h
+Implemented MCTS using similar setup as AlphaGo Zero, except for NN ofcourse. In each leaf, game is simulated till end and then weighted score (divided by 105% of starting score) is propagated up. Hyperparamters (C_PUCT) might want tuning, currently gets to 4096 with 2000 sims per move consistently, slightly better than simple MC (empirically it seems that way atleast). About 10x slower than MC, Numba didn't like compiling dictionaries.
+
+10h
