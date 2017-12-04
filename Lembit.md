@@ -1,6 +1,7 @@
 ## Log
 ### 30.10. - 05.11.
 Reading paper, searching explaninig links. Watched David Silver lectures on Reinforcement learning.
+  * [Nature paper - pdf](https://www.gwern.net/docs/rl/2017-silver.pdf)
   * [AlgoGo Zero diagram](https://medium.com/applied-data-science/alphago-zero-explained-in-one-diagram-365f5abf67e0)
   * [Blog post about AG Zero](http://tim.hibal.org/blog/alpha-zero-how-and-why-it-works/)
   * [David Silver RL course](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html)
