@@ -27,3 +27,9 @@ Simple MC search. **Move count** vs **score**. Some small testing (20 samples) s
 Implemented MCTS using similar setup as AlphaGo Zero, except for NN ofcourse. In each leaf, game is simulated till end and then weighted score (divided by 105% of starting score) is propagated up. Hyperparamters (C_PUCT) might want tuning, currently gets to 4096 with 2000 sims per move consistently, slightly better than simple MC (empirically it seems that way atleast). About 10x slower than MC, Numba didn't like compiling dictionaries.
 
 10h
+
+### 04.12. - 10.12.
+* Wrote some intro and background for the report checkpoint.  
+  2h
+* Wrote the 2048 in Golang and tried simulating. Single core was ~2x faster than single core numba. Parallel didn't work for some reason. Seems it makes sense to proceed with Python/C++.  
+  3h
