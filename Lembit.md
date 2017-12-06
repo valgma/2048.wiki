@@ -30,6 +30,6 @@ Implemented MCTS using similar setup as AlphaGo Zero, except for NN ofcourse. In
 
 ### 04.12. - 10.12.
 * Wrote some intro and background for the report checkpoint.  
-  2h
+  3h
 * Wrote the 2048 in Golang and tried simulating. Single core was ~2x faster than single core numba. Parallel didn't work for some reason. Seems it makes sense to proceed with Python/C++.  
   3h
