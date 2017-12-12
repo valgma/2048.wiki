@@ -43,5 +43,6 @@ Meeting on Monday.
 * Karl will investigate HPC options. Will try to port the code.
 * Raul-Martin will investigate options to get NN running in separate processes/threads.
 * Lembit will add option to run regular MCTS (without network) and train initially based on those results.
-* Karl will investigate loss function.  
+* Karl will investigate loss function.
+* Value function still open.  
   2h
