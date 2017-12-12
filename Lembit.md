@@ -33,3 +33,7 @@ Implemented MCTS using similar setup as AlphaGo Zero, except for NN ofcourse. In
   3h
 * Wrote the 2048 in Golang and tried simulating. Single core was ~2x faster than single core numba. Parallel didn't work for some reason. Seems it makes sense to proceed with Python/C++.  
   3h
+* Refactored the game & pipeline code. Now reasonable in class structure. Also, multiprocess approach - neural network runs in main process and each game in its own process. Interaction through queues - when game needs prediction, it puts it into NN evaluation queue, once that queue is long enouhg, the network evaluates and sends answers. After one game is over, the game process sends for each move (state, prediction, score) results to TrainingSet. Once enough games have been finished, the TrainingSet samples data and sends to NN for retraining.  
+Currently no evaluation of NN training, simpy network is retrained each time.  
+Big problem is that it is not trivial to make Tensorflow multiprocess, thus resulting only on concurrent NN. This makes the pipeline quite slow. 
+  15h
