@@ -35,5 +35,13 @@ Implemented MCTS using similar setup as AlphaGo Zero, except for NN ofcourse. In
   3h
 * Refactored the game & pipeline code. Now reasonable in class structure. Also, multiprocess approach - neural network runs in main process and each game in its own process. Interaction through queues - when game needs prediction, it puts it into NN evaluation queue, once that queue is long enouhg, the network evaluates and sends answers. After one game is over, the game process sends for each move (state, prediction, score) results to TrainingSet. Once enough games have been finished, the TrainingSet samples data and sends to NN for retraining.  
 Currently no evaluation of NN training, simpy network is retrained each time.  
-Big problem is that it is not trivial to make Tensorflow multiprocess, thus resulting only on concurrent NN. This makes the pipeline quite slow.  
+Big problem is that it is not trivial to make Tensorflow multiprocess, thus resulting only on concurrent NN. This combined with Python inefficiency, makes the pipeline very slow.
   15h
+
+### 11.12. - 17.12.
+Meeting on Monday.
+* Karl will investigate HPC options. Will try to port the code.
+* Raul-Martin will investigate options to get NN running in separate processes/threads.
+* Lembit will add option to run regular MCTS (without network) and train initially based on those results.
+* Karl will investigate loss function.  
+  2h
