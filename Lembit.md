@@ -46,3 +46,9 @@ Meeting on Monday.
 * Karl will investigate loss function.
 * Value function still open.  
   2h
+
+Some changes
+* added possibility to train network initially with MC simulation (now game better results than MCST)
+* changed sampling so that it should sample from 20 * N last games not only N
+* changed training input for policy - now one hot vector to match categorical_crossentropy (this is still wrong..we want to match distribution)  
+3h
