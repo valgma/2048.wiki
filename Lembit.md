@@ -52,3 +52,6 @@ Some changes
 * changed sampling so that it should sample from 20 * N last games not only N
 * changed training input for policy - now one hot vector to match categorical_crossentropy (this is still wrong..we want to match distribution)  
 3h
+
+Played around with network a bit, got it playing around 15k-30k score, only MC. Used data from around 1000 games to train it.  
+3h
